@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Industrial | Lucas Cardozo</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+   <header class="header">
+    <div class="logo">LUCAS CARDOZO</div>
+    <nav class="nav">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+    <section id="proyectos">
+        <h2 style="padding: 0 10%;">Proyectos</h2>
+        <div id="portfolio-grid" class="grid"></div>
+    </section>
+
+    <section id="sobre-mi">
+        <h2>Sobre mí</h2>
+        <p>Licenciado en Diseño Industrial - Diseñador UX/UI</p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <div class="contenedor-botones-contacto">
+            <a href="mailto:lcardozo.di@gmail.com" class="btn-contacto">Email</a>
+            <a href="https://www.linkedin.com/in/lucas-cardozo-981a8b21b/" target="_blank" class="btn-contacto">LinkedIn</a>
+            <a href="CV_Disenador.pdf" download class="btn-contacto">Descargar CV</a>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <p>&copy; 2026 — Lucas Cardozo Diseñador Industrial</p>
+    </footer>
+
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modal-img" src="" alt="Proyecto">
+            <h2 id="modal-title"></h2>
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

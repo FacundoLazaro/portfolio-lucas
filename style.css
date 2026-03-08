@@ -1,0 +1,55 @@
+/* Importación de tipografía profesional */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+/* Reset y Global */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { 
+    font-family: 'Inter', sans-serif; 
+    margin: 0; 
+    color: #1a1a1a; 
+    line-height: 1.6; 
+    font-weight: 400; 
+}
+
+/* Header Fijo */
+.header {
+    position: sticky; top: 0; background: #fff;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 10%; border-bottom: 1px solid #eee; z-index: 1000;
+}
+.logo { font-weight: 600; letter-spacing: 2px; }
+.nav a { 
+    text-decoration: none; color: #1a1a1a; margin-left: 30px; 
+    text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; font-weight: 600; 
+}
+
+/* Proyectos */
+#proyectos { padding: 100px 10%; } 
+h2 { font-weight: 300; text-transform: uppercase; letter-spacing: 4px; }
+.grid { 
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 60px; 
+}
+.project-card img { width: 100%; filter: grayscale(100%); transition: 0.5s; cursor: pointer; }
+.project-card img:hover { filter: grayscale(0%); transform: scale(1.02); }
+
+/* Secciones */
+#sobre-mi, #contacto { padding: 200px 10%; text-align: center; }
+
+/* Botones Contacto */
+.contenedor-botones-contacto { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 50px; }
+.btn-contacto { 
+    display: inline-block; text-decoration: none; color: #1a1a1a; border: 1px solid #1a1a1a;
+    width: 200px; padding: 18px 0; text-transform: uppercase; font-size: 0.75rem; 
+    letter-spacing: 2px; text-align: center; transition: 0.4s; font-weight: 600;
+}
+.btn-contacto:hover { background: #1a1a1a; color: #fff; }
+
+/* Modal */
+.modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(255,255,255,0.98); z-index: 2000; overflow-y: auto; }
+.modal-content { margin: 5% auto; width: 50%; padding: 40px; }
+.close-btn { float: right; font-size: 2rem; cursor: pointer; }
+
+footer { text-align: center; padding: 60px; border-top: 1px solid #eee; color: #aaa; font-size: 0.8rem; }
